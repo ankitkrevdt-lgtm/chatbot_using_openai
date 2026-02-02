@@ -1,0 +1,18 @@
+{
+  "company": {
+    "name": "EVD Technology",
+    "location": "Korba, Chhattisgarh, India",
+    "experience": "10+ years",
+    "clients": ["Vedanta", "NTPC", "MKC"],
+    "support": "24/7",
+    "hours": "Mon-Sat: 10am-7pm"
+  },
+  "services": {
+    "web_development": "Custom websites, e-commerce, enterprise apps",
+    "mobile_apps": "Android & iOS apps",
+    "digital_marketing": "SEO, social media",
+    "erp_crm": "LMS/ERP solutions",
+    "ui_ux": "User-centered design",
+    "saas": "Scalable cloud platforms"
+  }
+}
